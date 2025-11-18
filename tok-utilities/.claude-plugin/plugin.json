@@ -1,0 +1,8 @@
+{
+  "name": "tok-utilities",
+  "description": "Utilities for working with Ansible and Git",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tony Kay"
+  }
+}
