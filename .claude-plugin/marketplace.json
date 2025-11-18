@@ -1,13 +1,13 @@
 {
-"name": "tok-utilities-marketplace",
-"owner": {
-"name": "Tony Kay"
-},
-"plugins": [
-{
   "name": "tok-utilities-marketplace",
-  "source": "./tok-utilities",
-  "description": "Utilities for working with Ansible and Git"
-}
-]
+  "owner": {
+    "name": "Tony Kay"
+  },
+  "plugins": [
+    {
+      "name": "tok-utilities",
+      "source": "./tok-utilities",
+      "description": "Utilities for working with Ansible and Git"
+    }
+  ]
 }
