@@ -1,0 +1,8 @@
+{
+  "name": "tok-ansible-utilities",
+  "description": "Utilities for working with Ansible playbooks and automation",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tony Kay"
+  }
+}

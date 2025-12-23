@@ -1,0 +1,8 @@
+{
+  "name": "tok-showroom-utilities",
+  "description": "Utilities for working with Showroom presentations",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tony Kay"
+  }
+}

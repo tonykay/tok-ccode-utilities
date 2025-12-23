@@ -1,0 +1,8 @@
+{
+  "name": "tok-git-utilities",
+  "description": "Utilities for working with Git repositories",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tony Kay"
+  }
+}

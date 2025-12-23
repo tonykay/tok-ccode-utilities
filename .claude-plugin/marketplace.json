@@ -1,13 +1,23 @@
 {
-  "name": "tok-utilities-marketplace",
+  "name": "tok-ccode-utilities",
   "owner": {
     "name": "Tony Kay"
   },
   "plugins": [
     {
-      "name": "tok-utilities",
-      "source": "./tok-utilities",
-      "description": "Utilities for working with Ansible and Git"
+      "name": "tok-ansible-utilities",
+      "source": "./tok-ansible-utilities",
+      "description": "Utilities for working with Ansible playbooks and automation"
+    },
+    {
+      "name": "tok-git-utilities",
+      "source": "./tok-git-utilities",
+      "description": "Utilities for working with Git repositories"
+    },
+    {
+      "name": "tok-showroom-utilities",
+      "source": "./tok-showroom-utilities",
+      "description": "Utilities for working with Showroom"
     }
   ]
 }
